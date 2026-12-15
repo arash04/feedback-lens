@@ -1,0 +1,25 @@
+feedback,label,case_type
+I love this service and the wonderful staff.,Positive,straightforward
+Excellent quality and fantastic value.,Positive,straightforward
+The agent was friendly and helpful.,Positive,straightforward
+The delivery was perfect.,Positive,straightforward
+I am very happy with my purchase.,Positive,straightforward
+Amazing work and great communication.,Positive,straightforward
+I hate this terrible service.,Negative,straightforward
+The product is awful and disappointing.,Negative,straightforward
+Rude staff and horrible support.,Negative,straightforward
+I am angry about this broken product.,Negative,straightforward
+The experience was frustrating and unpleasant.,Negative,straightforward
+Poor quality and terrible packaging.,Negative,straightforward
+The order number is 7842.,Neutral,straightforward
+The parcel contains two items.,Neutral,straightforward
+I placed the order on Monday.,Neutral,straightforward
+The shop opens at nine.,Neutral,straightforward
+The package weighs two kilograms.,Neutral,straightforward
+My account has an email address.,Neutral,straightforward
+Great another broken parcel. Just what I needed.,Negative,sarcasm
+I love waiting three hours for a delivery.,Negative,sarcasm
+The product is excellent but the service is awful.,Negative,mixed_subjective
+Not bad at all.,Positive,negation
+The service was not good.,Negative,negation
+This is sick in the best way.,Positive,slang
